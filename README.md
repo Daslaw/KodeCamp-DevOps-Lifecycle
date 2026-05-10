@@ -28,4 +28,3 @@ This repository contains a concise breakdown of the **DevOps Lifecycle** as part
 **Project Link:** [KodeCamp-DevOps-Lifecycle](https://github.com/Daslaw/KodeCamp-DevOps-Lifecycle.git)
 
 ⭐ If you found this project helpful, consider giving it a star!
-# KodeCamp-DevOps-Lifecycle
